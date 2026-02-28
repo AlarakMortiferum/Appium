@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: io.appium:java-client:9.2.2" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="io.appium" artifactId="java-client" version="9.2.2" baseVersion="9.2.2" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.appium/java-client/9.2.2/78fb3bfd6bb6f0c411470e500f95eacdd4522da/java-client-9.2.2.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.appium/java-client/9.2.2/33ead2f46e77c4e2fedcc69fdc7bed76eed6e5e4/java-client-9.2.2-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.appium/java-client/9.2.2/ff777f018d28ee2b389e78896e257729c7d79ec5/java-client-9.2.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

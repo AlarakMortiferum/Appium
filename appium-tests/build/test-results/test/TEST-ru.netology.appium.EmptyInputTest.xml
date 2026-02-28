@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.netology.appium.EmptyInputTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-02-28T19:43:55" hostname="LUMENMUNDI" time="10.838">
+  <properties/>
+  <testcase name="shouldNotChangeTextWhenInputIsEmptyOrSpaces()" classname="ru.netology.appium.EmptyInputTest" time="10.838"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
